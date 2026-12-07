@@ -3,7 +3,7 @@ version: 2.1
 jobs:
   linting:
     docker:
-      - image: cimg/node:20.11
+      - image: cimg/node:22.14
     steps:
       - checkout
       - restore_cache:
@@ -28,7 +28,7 @@ jobs:
 
   testing:
     docker:
-      - image: cimg/node:20.11
+      - image: cimg/node:22.14
     steps:
       - checkout
       - restore_cache:
@@ -48,7 +48,7 @@ jobs:
 
   code_coverage:
     docker:
-      - image: cimg/node:20.11
+      - image: cimg/node:22.14
     steps:
       - checkout
       - restore_cache:
@@ -71,7 +71,7 @@ jobs:
 
   randomize_cached_files:
     docker:
-      - image: cimg/node:20.11
+      - image: cimg/node:22.14
     steps:
       - checkout
       - restore_cache:
@@ -94,7 +94,7 @@ jobs:
 
   publish:
     docker:
-      - image: cimg/node:20.11
+      - image: cimg/node:22.14
     steps:
       - checkout
       - restore_cache:
